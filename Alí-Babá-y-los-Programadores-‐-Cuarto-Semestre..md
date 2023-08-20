@@ -1,8 +1,12 @@
-# Universidad Tecnológica Nacional - San Rafael
-## Tecnicatura Universitaria en Programación - Cuarto Semestre
-### Prof. Ariel Betancud
+# <div align="center">
+ Universidad Tecnológica Nacional - San Rafael</a></div>
+
+## <div align="center"> 
+Tecnicatura Universitaria en Programación - Cuarto Semestre</a></div>
+
+### <div align="center">  Prof. Ariel Betancud</a></div>
 ***
-***
+
 
 ## Materia: Laboratorio IV 2023
 
