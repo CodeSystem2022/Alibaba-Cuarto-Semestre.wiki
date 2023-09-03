@@ -1,4 +1,4 @@
-## Semana 1
+## Semana 2
 Fecha: 23/08 - 28/08
 
 ## Materia: Metodología de sistemas 2023
