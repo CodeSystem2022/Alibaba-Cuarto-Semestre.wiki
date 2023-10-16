@@ -8,7 +8,7 @@ Preview
 Edit mode: 
 Markdown
 # Semana 7
-Fecha: 26/09 - 07/10
+Fecha: 27/09 - 07/10
 ## Materia: Laboratorio IV 2023
 
 ## Python
@@ -23,7 +23,7 @@ Preview
 Edit mode: 
 Markdown
 # Semana 
-Fecha: 26/09 - 07/10
+Fecha: 27/09 - 07/10
 ## Materia: Laboratorio IV 2023
 
 ## Python
@@ -69,26 +69,55 @@ Preview
     
 Edit mode: 
 Markdown
-# Semana 6
-Fecha: 26/09 - 07/10
+# Semana 7
+Fecha: 27/09 - 07/10
 ## Materia: Laboratorio IV 2023
 
 ## JavaSript
+Continuamos con lo que ya comenzamos en el proyecto con el Stack PERN, agradecemos a Daniel Guerrero por su aporte a la tecnicatura -> se recomienda que hagan este excelente trabajo para crecer en los conocimientos de diferentes tecnologías...
 
-<details>
-<summary> Clase 05 - Proyecto con stack pern por Daniel Guerrero - 18 de Septiembre de 2023.</summary><br>
-EL STACK ES -> PERN => PostgreSQL, Express, Node, React <br>
 
-5.1 Introducción al proyecto -> Parte 1 y 2 <br>
-5.2 Instalación de depende
-ncias para producción -> npm init -y <br>
-5.3 Instalación de dependencias para desarrollo -> npm i nodemon eslint -D <br>
-5.4 Creación de las carpetas para el backend <br>
-5.5 Creación de la carpeta para la base de datos <br>
-5.6 Creación del servidor de express <br>
-5.7 Lanzamiento del servidor -> Parte 1 y 2 <br>
-5.8 Añadiendo cosas al servidor -> Parte 1, 2 y 3 <br>
-</details>
+FUNCIONALIDADES CRUD
+
+6.1 Conexión con la base de datos
+
+[Teclear aquí para VER el video 1](https://drive.google.com/file/d/1y9HWJMrzZemqvPTxjqWj-2VXZYg11yz9/view?usp=drive_link)
+
+6.2 Comenzamos con la conexión de crearTareas -> 
+
+Parte -> 1 Aseguramos que lo que viene del front o el cliente funcione...
+
+[Teclear aquí para VER el video 2](https://drive.google.com/file/d/1SF3Tfm27wTjLD8rwCup774np01kaq4lh/view?usp=drive_link)
+
+Parte -> 2 Se crea la base de datos y la tabla => se configura el archivo db.js
+
+[Teclear aquí para VER el video 3](https://drive.google.com/file/d/1yQLSDQwk0RdnZmbcet941zw_WA1Dwp02/view?usp=drive_link)
+
+Parte -> 3 Pruebas y manejo de errores
+
+[Teclear aquí para VER el video 4](https://drive.google.com/file/d/195QaZPCVfMdu9pyjhKAqF7JE6WaQ_4-B/view?usp=drive_link)
+
+Parte -> 4 Utilización de Returning => para que devuelva una respuesta
+
+[Teclear aquí para VER el video 5](https://drive.google.com/file/d/1VzeouNNgl8Isp7gtSPaSKn8ExNdj60iW/view?usp=drive_link)
+
+
+
+6.3 Método para listarTareas -> en plural
+
+[Teclear aquí para VER el video 6](https://drive.google.com/file/d/1l36iVoFIept8ahgrWizBg9J_3E8RYHIt/view?usp=drive_link)
+
+6.4 Método para obtener tarea -> listarTarea => ahora en singular
+
+[Teclear aquí para VER el video 7](https://drive.google.com/file/d/15EAd-Jh5Z78DH3kOk8oVNtC4tN7A6nRG/view?usp=drive_link)
+
+6.5 Método eliminarTarea
+
+[Teclear aquí para VER el video 8](https://drive.google.com/file/d/1ugijjy9d3q0BO-afLLtQ9hHJBTTsNp1s/view?usp=drive_link)
+
+6.6 Método actualizarTarea
+
+[Teclear aquí para VER el video 9](https://drive.google.com/file/d/1Zg7hxW4RTtyjd3YaDUvqulVN8_t0CApW/view?usp=drive_link)
 
 ***
 
@@ -96,15 +125,39 @@ ncias para producción -> npm init -y <br>
 
 ## Java Avanzado
 
-<details>
-<summary> Clase 06 - Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 01 - 20 de septiembre de 2023.</summary><br>
-6.1 Comenzamos presentando el brief del proyecto <br>
-6.2 Configuración y descarga del proyecto <br>
-6.3 Abrimos el proyecto y configuramos <br>
-Parte 1 -> Abrir proyecto <br>
-Parte 2 -> log-back.xml y commit <br>
-Parte 3 -> Conexión a la base de datos => Parte 1 y 2 <br>
-</details>
+Continuamos con el proyecto de Tienda de libros
+
+[Clase en Vivo](https://youtube.com/live/WSxaetNDl4k?feature=share)
+
+7.1 Clase entidad Libro
+
+[Teclear aquí para VER el video 1](https://drive.google.com/file/d/1FmZxn8_cwrdCC3Q_76BGAncze9ni7ZLe/view?usp=drive_link)
+
+7.2 Creación de la tabla libro en la base de datos
+
+[Teclear aquí para VER el video 2](https://drive.google.com/file/d/1fmx8El7o2gCEhG91xfPsGRhL61Pirwxk/view?usp=drive_link)
+
+7.3 Capa de Datos -> JpaRepository
+
+[Teclear aquí para VER el video 3](https://drive.google.com/file/d/1BrpWScHOcj_B6rqd12b2AUFIivrUFmkN/view?usp=drive_link)
+
+7.4 Capa de Servicio -> Esto es de buenas prácticas
+
+Parte 1 -> Interface ILibroServicio
+
+[Teclear aquí para VER el video 4](https://drive.google.com/file/d/1t0YqvePNd-ZB14RHbad2OsE36BALjTFF/view?usp=drive_link)
+
+Parte 2 -> Clase LibroServicio => implementación
+
+[Teclear aquí para VER el video 5](https://drive.google.com/file/d/1_pcENs0vK9EK8rxj4cNPe5BU0G-T998I/view?usp=drive_link)
+
+7.5 Capa de Presentación -> Swing
+
+[Teclear aquí para VER el video 6](https://drive.google.com/file/d/1WqQ2u-pmNvgt-LdE16SG-njab-H1mbtc/view?usp=drive_link)
+
+7.6 Constructor para la inyección de dependencias de Spring
+
+[Teclear aquí para VER el video 7](https://drive.google.com/file/d/1mO2x0iZXAl4gkqFqkWcPACU7Cl_jdCj-/view?usp=drive_link)
 
 ## Node
 <details>
@@ -129,19 +182,11 @@ Preview
     
 Edit mode: 
 Markdown
-# Semana 6
-Fecha: 18/09 - 24/09
+# Semana 7
+Fecha: 27/09 - 07/10
 ## Materia: Laboratorio IV 2023
 
-## Python
-<details>
-<summary> Clase 05 Profundizando en String - 18 de Septiembre de 2023. </summary><br>
-5.1 Documentación -> doc string <br>
-5.2 Dunder doc (__doc__) -> parte 1 y 2 <br>
-5.3 String inmutables <br>
-5.4 Método join para colecciones a cadenas -> Parte 1 y 2 <br>
-5.5 Método split cadena a lista -> Parte 1 y 2 <br>
-</details>
+
 
 ## JavaSript
 
@@ -241,13 +286,6 @@ Parte 2 -> Clase LibroServicio => implementación
 
 [Teclear aquí para VER el video 7](https://drive.google.com/file/d/1mO2x0iZXAl4gkqFqkWcPACU7Cl_jdCj-/view?usp=drive_link)
 
-## Node
-<details>
-<summary> Clase 06 Variables de Entorno - Variables de Entorno - 20 de septiembre de 2023.</summary><br>
-6.1 Configurar variables de entorno <br>
-6.2 Pruebas para aclarar conceptos <br>
-6.3 Buenas prácticas en Node <br>
-</details>
 
 ***
 > 
@@ -256,46 +294,48 @@ Attach files by dragging & dropping, selecting or pasting them.
 Edit message
 Write a small message here explaining this change. (Optional)
 
-
-## JavaSript
-
-<details>
-<summary> Clase 05 - Proyecto con stack pern por Daniel Guerrero - 18 de Septiembre de 2023.</summary><br>
-EL STACK ES -> PERN => PostgreSQL, Express, Node, React <br>
-
-5.1 Introducción al proyecto -> Parte 1 y 2 <br>
-5.2 Instalación de dependencias para producción -> npm init -y <br>
-5.3 Instalación de dependencias para desarrollo -> npm i nodemon eslint -D <br>
-5.4 Creación de las carpetas para el backend <br>
-5.5 Creación de la carpeta para la base de datos <br>
-5.6 Creación del servidor de express <br>
-5.7 Lanzamiento del servidor -> Parte 1 y 2 <br>
-5.8 Añadiendo cosas al servidor -> Parte 1, 2 y 3 <br>
-</details>
-
-***
-
 ## Materia: Metodología de sistemas 2023
 
-## Java Avanzado
-
-<details>
-<summary> Clase 06 - Proyecto Tienda de Libros con SpringBoot y Swing -> Parte 01 - 20 de septiembre de 2023.</summary><br>
-6.1 Comenzamos presentando el brief del proyecto <br>
-6.2 Configuración y descarga del proyecto <br>
-6.3 Abrimos el proyecto y configuramos <br>
-Parte 1 -> Abrir proyecto <br>
-Parte 2 -> log-back.xml y commit <br>
-Parte 3 -> Conexión a la base de datos => Parte 1 y 2 <br>
-</details>
-
 ## Node
-<details>
-<summary> Clase 06 Variables de Entorno - Variables de Entorno - 20 de septiembre de 2023.</summary><br>
-6.1 Configurar variables de entorno <br>
-6.2 Pruebas para aclarar conceptos <br>
-6.3 Buenas prácticas en Node <br>
-</details>
+Hoy vamos a avanzar en lo que son las herramientas que podemos usar en el desarrollo y en producción
+
+
+
+7.1 Nodemon -> herramienta para el desarrollo
+
+Instalación
+
+[Teclear aquí para VER el video 1](https://drive.google.com/file/d/18ct4Zq3XqQlLKJXGg9isfIbCLXAX_USa/view?usp=drive_link)
+
+
+
+[Documentación](https://github.com/remy/nodemon#nodemon)
+
+7.2 Problemas con Window -> ejecución de nodemon
+
+[Enlace](https://www.cdmon.com/es/blog/la-ejecucion-de-scripts-esta-deshabilitada-en-este-sistema-te-contamos-como-actuar)
+
+
+
+[Teclear aquí para VER el video 2](https://drive.google.com/file/d/1MfbQLURym9zKnxvj6WDnCAN6DdIPLOm6/view?usp=drive_link)
+
+7.3 PM2 -> herramienta para producción
+
+
+
+Instalación
+
+[Teclear aquí para VER el video 3](https://drive.google.com/file/d/13bw7gizXumCOOcJp_7iDBOZlbo4OsaV6/view?usp=drive_link)
+
+7.4 Ejecución de PM2
+
+Parte -> 1
+
+[Teclear aquí para VER el video 4](https://drive.google.com/file/d/10oSxO5vbFfcRPeSQiT7gZBO4hC-2A7KF/view?usp=drive_link)
+
+Parte -> 2
+
+[Teclear aquí para VER el video 5](https://drive.google.com/file/d/1YoDrVbhSaBAPfNvmbLK58fmAmo1DLk7e/view?usp=drive_link)
 
 ***
 > 
